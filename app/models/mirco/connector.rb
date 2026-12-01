@@ -3,7 +3,7 @@
 module Mirco
   class Connector
     attr_reader :hash, :channel
-    delegate :destination_channel_id, to: :connector_type
+    delegate :destination_channel_id, :charset, to: :connector_type
 
     def initialize(hash, channel:)
       @hash = hash || {}

@@ -26,6 +26,10 @@ module Mirco
         url
       end
 
+      def charset
+        properties['charsetEncoding']
+      end
+
       private
 
       def listener_ip

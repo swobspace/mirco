@@ -12,11 +12,15 @@
         <th><%= t('attributes.channel') %></th>
         <th class="notvisible"><%= t('attributes.enabled') %></th>
         <th><%= t('attributes.connector') %></th>
+        <th><%= t('attributes.transport_name') %></th>
+        <th><%= t('attributes.charset') %></th>
         <th class="notvisible"><%= t('attributes.enabled') %></th>
       </tr>
     </thead>
     <tfoot class="search">
       <tr>
+        <th></th>
+        <th></th>
         <th></th>
         <th></th>
         <th></th>
@@ -31,6 +35,8 @@
           <td> <%= conn.channel.name %> </td>
           <td><%= t(conn.channel.enabled?, scope: 'enabled') %></td>
           <td> <%= conn.name %> </td>
+          <td> <%= conn.transportName %> </td>
+          <td> <%= conn.charset %> </td>
           <td><%= t(conn.enabled?, scope: 'enabled') %></td>
         <% end %>
       <% end %>
