@@ -1,9 +1,10 @@
 = Changelog
 
-== 2.0.6-dev - unreleased
+== 2.0.6 - 2026-12-01
 
 * show server properties in index (system version, db, os, jvm version)
 * fetch properties job for periodic updates (schedule configurable)
+* add charset and connector type to connectors overview
 
 == 2.0.5 - 2026-11-21
 
