@@ -42,6 +42,10 @@ module Mirco
       def url
         nil
       end
+
+      def charset
+        ""
+      end
     end
   end
 end
