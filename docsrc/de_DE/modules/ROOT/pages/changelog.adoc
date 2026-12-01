@@ -1,5 +1,7 @@
 = Changelog
 
+== 2.0.7-dev - unreleased
+
 == 2.0.6 - 2026-12-01
 
 * show server properties in index (system version, db, os, jvm version)
