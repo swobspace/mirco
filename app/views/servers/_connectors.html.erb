@@ -30,7 +30,7 @@
     </tfoot>
     <tbody>
       <% connectors.each do |conn| %>
-        <%= content_tag(:tr, class: "#{'invalid' unless (conn.enabled? && conn.channel.enabled?)}") do %>
+        <%= content_tag(:tr, class: "#{'invalid' unless (conn.enabled? && conn.channel&.enabled?)}") do %>
           <td> <%= conn.url %> </td>
           <td> <%= conn.channel.name %> </td>
           <td><%= t(conn.channel.enabled?, scope: 'enabled') %></td>
