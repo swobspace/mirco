@@ -1,4 +1,5 @@
 # used in puml graphs
+require 'resolv'
 class NullInterfaceConnector
   attr_reader :name, :type, :url, :server_id, :host
   alias_attribute :id, :object_id
