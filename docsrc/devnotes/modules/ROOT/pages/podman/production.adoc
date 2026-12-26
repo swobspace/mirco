@@ -1,7 +1,7 @@
 = Podman: create an image for production
 :author: Wolfgang Barth
-:revdate: 2026-11-14
-:mircoversion: 2.0.4
+:revdate: 2026-12-26
+:mircoversion: 2.0.7
 :rubyversion: 3.4
 
 Just a memo for todos and code snippets ...
