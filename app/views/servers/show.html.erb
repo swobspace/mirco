@@ -245,7 +245,7 @@
                  connectors: @server.channels
                                     .map{|c| c.source_connector}
                                     .reject{|conn| conn&.transportName =~ /^Channel/}
-                                    # .reject{|conn| conn&.url.nil?}
+                                    .compact
       %>
     </div>
   </div>
@@ -261,7 +261,7 @@
                                     .map{|c| c.destination_connectors}
                                     .flatten
                                     .reject{|conn| conn&.transportName =~ /^Channel/}
-                                    # .reject{|conn| conn&.url.nil?}
+                                    .compact
       %>
 
     </div>
